@@ -1,5 +1,5 @@
 {
-    "period": "20261123 to 20261129",
+    "period": "20261124 to 20261130",
     "regions_tracked": [
         "USA",
         "CHN",
@@ -10,7 +10,7 @@
         "ITA",
         "ESP"
     ],
-    "total_events_filtered": "1830",
+    "total_events_filtered": "1964",
     "events_returned": "50",
     "events": [
         {
@@ -23,13 +23,22 @@
             "RiskScore": "180.0"
         },
         {
-            "SQLDATE": "2026-11-23",
-            "Actor1Name": "COLORADO",
+            "SQLDATE": "2026-11-30",
+            "Actor1Name": "WASHINGTON",
             "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-5.0",
-            "NumMentions": "30",
-            "SOURCEURL": "https://www.spokanepublicradio.org/2026-11-23/federal-judges-in-colorado-are-fed-up-with-ice-re-arresting-the-same-immigrants",
-            "RiskScore": "150.0"
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "16",
+            "SOURCEURL": "https://foxwilmington.com/exclusive-trumps-dc-crime-crackdown-tops-20000-arrests-as-more-americans-say-capital-is-safe/",
+            "RiskScore": "160.0"
+        },
+        {
+            "SQLDATE": "2026-11-30",
+            "Actor1Name": "AMERICAN",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-7.0",
+            "NumMentions": "16",
+            "SOURCEURL": "https://foxwilmington.com/holiday-porch-pirates-scout-delivery-habits-and-travel-posts-to-plunder-doorsteps-former-police-captain-warns/",
+            "RiskScore": "112.0"
         },
         {
             "SQLDATE": "2026-11-28",
@@ -41,21 +50,12 @@
             "RiskScore": "108.0"
         },
         {
-            "SQLDATE": "2026-11-24",
-            "Actor1Name": "SUPREME COURT",
+            "SQLDATE": "2026-11-29",
+            "Actor1Name": "KANSAS CITY",
             "ActionGeo_CountryCode": "US",
             "GoldsteinScale": "-10.0",
             "NumMentions": "10",
-            "SOURCEURL": "https://reason.com/people/aaron-tropper/",
-            "RiskScore": "100.0"
-        },
-        {
-            "SQLDATE": "2026-11-24",
-            "Actor1Name": "KING",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "10",
-            "SOURCEURL": "https://reason.com/2026/11/24/usc-freshman-blinded-in-one-eye-by-dhs-at-no-kings-rally-files-lawsuit/",
+            "SOURCEURL": "https://www.kctv5.com/2026/11/29/man-dies-after-shooting-kansas-city-bus-stop-police-investigate-homicide/",
             "RiskScore": "100.0"
         },
         {
@@ -69,30 +69,39 @@
         },
         {
             "SQLDATE": "2026-11-24",
-            "Actor1Name": "FLORIDA",
+            "Actor1Name": "SUPREME COURT",
             "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-9.5",
+            "GoldsteinScale": "-10.0",
             "NumMentions": "10",
-            "SOURCEURL": "https://www.clickorlando.com/weather/2026/11/24/rainy-dreary-wednesday-as-our-next-storm-system-arrives/",
-            "RiskScore": "95.0"
+            "SOURCEURL": "https://reason.com/people/aaron-tropper/",
+            "RiskScore": "100.0"
         },
         {
-            "SQLDATE": "2026-11-27",
-            "Actor1Name": "CALIF",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-9.5",
+            "SQLDATE": "2026-11-30",
+            "Actor1Name": "IRELAND",
+            "ActionGeo_CountryCode": "EI",
+            "GoldsteinScale": "-10.0",
             "NumMentions": "10",
-            "SOURCEURL": "https://www.sonomanews.com/2026/11/18/photos-wednesdays-storm-delivers-flooded-roadways-wind-and-cold-temperatures/",
-            "RiskScore": "95.0"
+            "SOURCEURL": "https://www.southernstar.ie/subscriber-exclusives/heir-islanders-recall-time-they-finally-saw-the-light-4382403",
+            "RiskScore": "100.0"
         },
         {
-            "SQLDATE": "2026-11-27",
+            "SQLDATE": "2026-11-24",
             "Actor1Name": "KING",
             "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-9.5",
+            "GoldsteinScale": "-10.0",
             "NumMentions": "10",
-            "SOURCEURL": "https://www.sonomanews.com/2026/11/18/photos-wednesdays-storm-delivers-flooded-roadways-wind-and-cold-temperatures/",
-            "RiskScore": "95.0"
+            "SOURCEURL": "https://reason.com/2026/11/24/usc-freshman-blinded-in-one-eye-by-dhs-at-no-kings-rally-files-lawsuit/",
+            "RiskScore": "100.0"
+        },
+        {
+            "SQLDATE": "2026-11-30",
+            "Actor1Name": "MISSISSIPPI",
+            "ActionGeo_CountryCode": "",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://cedarnews.net/newstasks/1216002/shooting-1-mississippi-valley-state-student-dead/",
+            "RiskScore": "100.0"
         },
         {
             "SQLDATE": "2026-11-24",
@@ -105,11 +114,47 @@
         },
         {
             "SQLDATE": "2026-11-27",
+            "Actor1Name": "KING",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-9.5",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.sonomanews.com/2026/11/18/photos-wednesdays-storm-delivers-flooded-roadways-wind-and-cold-temperatures/",
+            "RiskScore": "95.0"
+        },
+        {
+            "SQLDATE": "2026-11-27",
             "Actor1Name": "CALIF",
             "ActionGeo_CountryCode": "US",
             "GoldsteinScale": "-9.5",
             "NumMentions": "10",
             "SOURCEURL": "https://www.sonomanews.com/2026/11/18/photos-wednesdays-storm-delivers-flooded-roadways-wind-and-cold-temperatures/",
+            "RiskScore": "95.0"
+        },
+        {
+            "SQLDATE": "2026-11-27",
+            "Actor1Name": "CALIF",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-9.5",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.sonomanews.com/2026/11/18/photos-wednesdays-storm-delivers-flooded-roadways-wind-and-cold-temperatures/",
+            "RiskScore": "95.0"
+        },
+        {
+            "SQLDATE": "2026-10-31",
+            "Actor1Name": "MANCHESTER",
+            "ActionGeo_CountryCode": "UK",
+            "GoldsteinScale": "-9.5",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.dailymail.com/travel/article-16332521/free-holidays-brits-smuggling-warning-illegal-drugs.html",
+            "RiskScore": "95.0"
+        },
+        {
+            "SQLDATE": "2026-11-24",
+            "Actor1Name": "FLORIDA",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-9.5",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.clickorlando.com/weather/2026/11/24/rainy-dreary-wednesday-as-our-next-storm-system-arrives/",
             "RiskScore": "95.0"
         },
         {
@@ -122,21 +167,21 @@
             "RiskScore": "90.0"
         },
         {
-            "SQLDATE": "2026-11-26",
-            "Actor1Name": "VILLAGE",
+            "SQLDATE": "2026-11-28",
+            "Actor1Name": "UNITED STATES",
             "ActionGeo_CountryCode": "US",
             "GoldsteinScale": "-10.0",
             "NumMentions": "8",
-            "SOURCEURL": "https://www.standardspeaker.com/2026/11/26/new-jersey-under-state-of-emergency-as-storm-slams-shore-bringing-coastal-flooding/",
+            "SOURCEURL": "https://www.fox9.com/news/lakeville-red-flag-order-man-give-up-weapons-revealing-plans-kill-mn-governor-nov-28-2026",
             "RiskScore": "80.0"
         },
         {
-            "SQLDATE": "2026-11-24",
-            "Actor1Name": "WALL STREET JOURNAL",
-            "ActionGeo_CountryCode": "RS",
-            "GoldsteinScale": "-5.0",
-            "NumMentions": "16",
-            "SOURCEURL": "https://sbstatesman.com/146451/news/stony-brook-hosts-evan-gershkovich-to-discuss-russian-imprisonment-and-press-freedom/",
+            "SQLDATE": "2026-11-29",
+            "Actor1Name": "WISCONSIN",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "8",
+            "SOURCEURL": "https://www.fox969.com/2026/11/29/wisconsin-man-shot-after-allegedly-attacking-deputy-with-crowbar-sheriff/",
             "RiskScore": "80.0"
         },
         {
@@ -149,21 +194,30 @@
             "RiskScore": "80.0"
         },
         {
-            "SQLDATE": "2026-11-28",
-            "Actor1Name": "UNITED STATES",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "8",
-            "SOURCEURL": "https://www.fox9.com/news/lakeville-red-flag-order-man-give-up-weapons-revealing-plans-kill-mn-governor-nov-28-2026",
+            "SQLDATE": "2026-11-24",
+            "Actor1Name": "WALL STREET JOURNAL",
+            "ActionGeo_CountryCode": "RS",
+            "GoldsteinScale": "-5.0",
+            "NumMentions": "16",
+            "SOURCEURL": "https://sbstatesman.com/146451/news/stony-brook-hosts-evan-gershkovich-to-discuss-russian-imprisonment-and-press-freedom/",
             "RiskScore": "80.0"
         },
         {
-            "SQLDATE": "2026-11-24",
-            "Actor1Name": "AUTHORITIES",
+            "SQLDATE": "2026-11-26",
+            "Actor1Name": "VILLAGE",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "8",
+            "SOURCEURL": "https://www.standardspeaker.com/2026/11/26/new-jersey-under-state-of-emergency-as-storm-slams-shore-bringing-coastal-flooding/",
+            "RiskScore": "80.0"
+        },
+        {
+            "SQLDATE": "2026-11-27",
+            "Actor1Name": "CALIF",
             "ActionGeo_CountryCode": "US",
             "GoldsteinScale": "-9.5",
             "NumMentions": "8",
-            "SOURCEURL": "https://kiwaradio.com/news/iowa-state-patrol-seizes-van-phones-from-fatal-storm-lake-crash/",
+            "SOURCEURL": "https://www.sonomanews.com/2026/11/18/photos-wednesdays-storm-delivers-flooded-roadways-wind-and-cold-temperatures/",
             "RiskScore": "76.0"
         },
         {
@@ -185,22 +239,13 @@
             "RiskScore": "76.0"
         },
         {
-            "SQLDATE": "2026-11-27",
-            "Actor1Name": "CALIF",
+            "SQLDATE": "2026-11-24",
+            "Actor1Name": "AUTHORITIES",
             "ActionGeo_CountryCode": "US",
             "GoldsteinScale": "-9.5",
             "NumMentions": "8",
-            "SOURCEURL": "https://www.sonomanews.com/2026/11/18/photos-wednesdays-storm-delivers-flooded-roadways-wind-and-cold-temperatures/",
+            "SOURCEURL": "https://kiwaradio.com/news/iowa-state-patrol-seizes-van-phones-from-fatal-storm-lake-crash/",
             "RiskScore": "76.0"
-        },
-        {
-            "SQLDATE": "2026-11-23",
-            "Actor1Name": "FLORIDA",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-9.2",
-            "NumMentions": "8",
-            "SOURCEURL": "https://www.winknews.com/news/fema-announces-nearly-400-million-for-florida-recovery-work/article_a470d61e-f2d6-4768-90f1-d913877dca9b.html",
-            "RiskScore": "73.6"
         },
         {
             "SQLDATE": "2026-11-24",
@@ -212,12 +257,12 @@
             "RiskScore": "72.0"
         },
         {
-            "SQLDATE": "2026-11-24",
-            "Actor1Name": "COLORADO",
+            "SQLDATE": "2026-11-25",
+            "Actor1Name": "FLORIDA",
             "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-7.0",
-            "NumMentions": "10",
-            "SOURCEURL": "https://www.clickorlando.com/news/local/2026/11/24/furry-fury-colorado-man-blamed-for-bomb-threat-at-orlando-furry-convention/",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "7",
+            "SOURCEURL": "https://www.arkansasonline.com/news/2026/nov/25/man-wanted-in-florida-murder-arrested-near-west/",
             "RiskScore": "70.0"
         },
         {
@@ -230,33 +275,6 @@
             "RiskScore": "70.0"
         },
         {
-            "SQLDATE": "2026-11-23",
-            "Actor1Name": "SUICIDE BOMBER",
-            "ActionGeo_CountryCode": "UK",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "7",
-            "SOURCEURL": "https://www.theepochtimes.com/world/thousands-evacuated-as-unknown-substance-halts-us-rappers-uk-concert-6128222",
-            "RiskScore": "70.0"
-        },
-        {
-            "SQLDATE": "2026-11-23",
-            "Actor1Name": "GERMANY",
-            "ActionGeo_CountryCode": "SP",
-            "GoldsteinScale": "-7.0",
-            "NumMentions": "10",
-            "SOURCEURL": "https://canadianinquirer.net/2026/11/24/bomb-threats-target-hundreds-of-schools-in-germany-and-denmark-police-say/",
-            "RiskScore": "70.0"
-        },
-        {
-            "SQLDATE": "2026-11-25",
-            "Actor1Name": "FLORIDA",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "7",
-            "SOURCEURL": "https://www.arkansasonline.com/news/2026/nov/25/man-wanted-in-florida-murder-arrested-near-west/",
-            "RiskScore": "70.0"
-        },
-        {
             "SQLDATE": "2026-11-24",
             "Actor1Name": "CHICAGO",
             "ActionGeo_CountryCode": "US",
@@ -266,39 +284,39 @@
             "RiskScore": "70.0"
         },
         {
-            "SQLDATE": "2026-11-23",
-            "Actor1Name": "WORKER",
+            "SQLDATE": "2026-11-24",
+            "Actor1Name": "COLORADO",
             "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "7",
-            "SOURCEURL": "https://www.nbcphiladelphia.com/news/local/pha-worker-shot-morton-homes-philadelphia-saturday/4501976/",
+            "GoldsteinScale": "-7.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.clickorlando.com/news/local/2026/11/24/furry-fury-colorado-man-blamed-for-bomb-threat-at-orlando-furry-convention/",
             "RiskScore": "70.0"
         },
         {
-            "SQLDATE": "2026-11-23",
+            "SQLDATE": "2026-11-30",
             "Actor1Name": "UNITED STATES",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "7",
-            "SOURCEURL": "https://www.41nbc.com/sandersville-shooting-investigation-hall-street-gbi/",
-            "RiskScore": "70.0"
-        },
-        {
-            "SQLDATE": "2026-11-27",
-            "Actor1Name": "FRENCH",
-            "ActionGeo_CountryCode": "UP",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "6",
-            "SOURCEURL": "https://www.arabnews.com/world/french-far-right-leader-le-pen-clashes-with-macron-over-eu-budget-3014325",
-            "RiskScore": "60.0"
+            "ActionGeo_CountryCode": "IS",
+            "GoldsteinScale": "-6.5",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.israelnationalnews.com/news/437462",
+            "RiskScore": "65.0"
         },
         {
             "SQLDATE": "2026-11-25",
-            "Actor1Name": "ATTORNEY",
+            "Actor1Name": "MISSISSIPPI",
             "ActionGeo_CountryCode": "US",
             "GoldsteinScale": "-10.0",
             "NumMentions": "6",
-            "SOURCEURL": "https://unionrecorder.com/2026/11/25/d-a-officer-involved-shooting-of-teen-legally-justified/",
+            "SOURCEURL": "https://www.inquisitr.com/knox-stokes-families-plane-crash/",
+            "RiskScore": "60.0"
+        },
+        {
+            "SQLDATE": "2026-11-30",
+            "Actor1Name": "NVIDIA",
+            "ActionGeo_CountryCode": "CH",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "6",
+            "SOURCEURL": "https://www.techradar.com/computing/gpu/annoyed-by-stuttering-in-your-pc-games-of-late-if-youve-got-an-nvidia-gpu-and-run-the-gigabyte-control-center-you-need-to-update-the-app",
             "RiskScore": "60.0"
         },
         {
@@ -311,12 +329,39 @@
             "RiskScore": "60.0"
         },
         {
-            "SQLDATE": "2026-11-23",
-            "Actor1Name": "INDIANA",
+            "SQLDATE": "2026-11-27",
+            "Actor1Name": "FRENCH",
+            "ActionGeo_CountryCode": "UP",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "6",
+            "SOURCEURL": "https://www.arabnews.com/world/french-far-right-leader-le-pen-clashes-with-macron-over-eu-budget-3014325",
+            "RiskScore": "60.0"
+        },
+        {
+            "SQLDATE": "2026-11-30",
+            "Actor1Name": "COMPANIES",
             "ActionGeo_CountryCode": "US",
             "GoldsteinScale": "-10.0",
             "NumMentions": "6",
-            "SOURCEURL": "https://www.newsandtribune.com/news/state-defense-make-arguments-to-indiana-supreme-court-in-jeffersonville-murder-case-appeal/article_a193a9a2-d959-404e-a0e6-d097be3ac6b8.html",
+            "SOURCEURL": "https://reason.com/2026/11/30/democrats-and-republicans-conspire-to-kill-free-markets/",
+            "RiskScore": "60.0"
+        },
+        {
+            "SQLDATE": "2026-11-30",
+            "Actor1Name": "NVIDIA",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "6",
+            "SOURCEURL": "https://reason.com/2026/11/30/democrats-and-republicans-conspire-to-kill-free-markets/",
+            "RiskScore": "60.0"
+        },
+        {
+            "SQLDATE": "2026-11-30",
+            "Actor1Name": "",
+            "ActionGeo_CountryCode": "CH",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "6",
+            "SOURCEURL": "https://www.techradar.com/computing/gpu/annoyed-by-stuttering-in-your-pc-games-of-late-if-youve-got-an-nvidia-gpu-and-run-the-gigabyte-control-center-you-need-to-update-the-app",
             "RiskScore": "60.0"
         },
         {
@@ -330,11 +375,11 @@
         },
         {
             "SQLDATE": "2026-11-25",
-            "Actor1Name": "MISSISSIPPI",
+            "Actor1Name": "ATTORNEY",
             "ActionGeo_CountryCode": "US",
             "GoldsteinScale": "-10.0",
             "NumMentions": "6",
-            "SOURCEURL": "https://www.inquisitr.com/knox-stokes-families-plane-crash/",
+            "SOURCEURL": "https://unionrecorder.com/2026/11/25/d-a-officer-involved-shooting-of-teen-legally-justified/",
             "RiskScore": "60.0"
         },
         {
@@ -374,15 +419,6 @@
             "RiskScore": "54.0"
         },
         {
-            "SQLDATE": "2026-11-23",
-            "Actor1Name": "JUDGE",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-6.5",
-            "NumMentions": "8",
-            "SOURCEURL": "https://nypost.com/2026/11/23/us-news/nycs-doe-held-in-contempt-for-stonewalling-records-on-teachers-fired-over-covid-vaccine/",
-            "RiskScore": "52.0"
-        },
-        {
             "SQLDATE": "2026-11-24",
             "Actor1Name": "KANSAS CITY",
             "ActionGeo_CountryCode": "US",
@@ -392,39 +428,12 @@
             "RiskScore": "50.0"
         },
         {
-            "SQLDATE": "2026-11-27",
-            "Actor1Name": "THE ASSOCIATED PRESS",
+            "SQLDATE": "2026-11-30",
+            "Actor1Name": "SOUTH CAROLINA",
             "ActionGeo_CountryCode": "US",
             "GoldsteinScale": "-5.0",
             "NumMentions": "10",
-            "SOURCEURL": "https://www.chicagotribune.com/2026/11/27/cook-county-circuit-court-online-portal-outage-cybersecurity-incident/",
-            "RiskScore": "50.0"
-        },
-        {
-            "SQLDATE": "2026-11-24",
-            "Actor1Name": "TERRORIST",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-5.0",
-            "NumMentions": "10",
-            "SOURCEURL": "https://www.clickorlando.com/news/local/2026/11/24/furry-fury-colorado-man-blamed-for-bomb-threat-at-orlando-furry-convention/",
-            "RiskScore": "50.0"
-        },
-        {
-            "SQLDATE": "2026-11-24",
-            "Actor1Name": "UNITED KINGDOM",
-            "ActionGeo_CountryCode": "UK",
-            "GoldsteinScale": "-5.0",
-            "NumMentions": "10",
-            "SOURCEURL": "https://www.aol.co.uk/articles/brooklyn-beckham-now-owns-trademark-223453000.html",
-            "RiskScore": "50.0"
-        },
-        {
-            "SQLDATE": "2026-11-24",
-            "Actor1Name": "CITIZEN",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-5.0",
-            "NumMentions": "10",
-            "SOURCEURL": "https://www.lebanondemocrat.com/lebanon/wilson-county-businessman-pleads-guilty-to-tax-charges/article_1c85cd89-ae2c-59f2-8475-eac3d13d9b79.html",
+            "SOURCEURL": "https://wpde.com/news/local/state-sen-deon-tedder-calls-for-consumer-safeguards-to-keep-hemp-businesses-operating",
             "RiskScore": "50.0"
         },
         {
@@ -437,30 +446,21 @@
             "RiskScore": "50.0"
         },
         {
-            "SQLDATE": "2026-11-23",
-            "Actor1Name": "IOWA",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "5",
-            "SOURCEURL": "https://dominicanrepublicpost.com/trump-delays-explosive-detonation-in-us-state-of-iowa-amid-legal-battles/",
+            "SQLDATE": "2026-11-29",
+            "Actor1Name": "NVIDIA",
+            "ActionGeo_CountryCode": "CH",
+            "GoldsteinScale": "-5.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
             "RiskScore": "50.0"
         },
         {
-            "SQLDATE": "2026-11-25",
-            "Actor1Name": "OREGON",
+            "SQLDATE": "2026-11-26",
+            "Actor1Name": "ARIZONA",
             "ActionGeo_CountryCode": "US",
             "GoldsteinScale": "-5.0",
             "NumMentions": "10",
-            "SOURCEURL": "https://www.kdrv.com/news/crimewatch/oregon-romance-scam-suspect-extradited-in-707k-gold-bar-plot/article_4e95f298-b6f9-4a8d-9bce-e7d6f2910de5.html",
-            "RiskScore": "50.0"
-        },
-        {
-            "SQLDATE": "2026-11-25",
-            "Actor1Name": "MASSACHUSETTS",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "5",
-            "SOURCEURL": "https://kyma.com/news/national-world/2026/11/25/massachusetts-man-shot-in-car-police-search-for-suspect/",
+            "SOURCEURL": "https://www.fox10phoenix.com/news/teen-us-citizen-arrested-arizona-after-border-patrol-finds-over-130-pounds-fentanyl-meth",
             "RiskScore": "50.0"
         }
     ]
