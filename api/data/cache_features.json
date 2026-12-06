@@ -1,13 +1,13 @@
 {
-    "last_updated": "2026-12-05 11:33:49",
-    "nb_events": 4603,
-    "avg_tone": -2.1306256106527877,
-    "tension_score": 31951.0,
-    "mat_conf_mentions": 2372,
-    "nb_events_lag1": 377,
-    "avg_tone_lag1": -3.2218854710166593,
-    "tension_score_lag1": 1957.9,
-    "nb_events_lag2": 36,
-    "avg_tone_lag2": -3.1608262942259917,
-    "tension_score_lag2": 338.2
+    "last_updated": "2026-12-06 11:28:55",
+    "nb_events": 5205,
+    "avg_tone": -2.138980601161891,
+    "tension_score": 37929.0,
+    "mat_conf_mentions": 2831,
+    "nb_events_lag1": 38,
+    "avg_tone_lag1": -3.9393465699425327,
+    "tension_score_lag1": 287.4,
+    "nb_events_lag2": 25,
+    "avg_tone_lag2": -3.158750247639267,
+    "tension_score_lag2": 277.2
 }
