@@ -1,5 +1,5 @@
 {
-    "period": "20261208 to 20261214",
+    "period": "20261209 to 20261215",
     "regions_tracked": [
         "USA",
         "CHN",
@@ -10,7 +10,7 @@
         "ITA",
         "ESP"
     ],
-    "total_events_filtered": "2665",
+    "total_events_filtered": "2661",
     "events_returned": "50",
     "events": [
         {
@@ -33,12 +33,12 @@
         },
         {
             "SQLDATE": "2026-12-14",
-            "Actor1Name": "HOSPITAL",
+            "Actor1Name": "",
             "ActionGeo_CountryCode": "US",
             "GoldsteinScale": "-10.0",
-            "NumMentions": "14",
-            "SOURCEURL": "https://cedarnews.net/newstasks/1283235/shooting-2-hospital-phoenix-crash-loved-ones/",
-            "RiskScore": "140.0"
+            "NumMentions": "12",
+            "SOURCEURL": "https://www.lpheralddispatch.com/news/local/no-injures-after-fire-at-michigan-city-bar/article_50c958c9-db37-500e-a1e1-9512a33f8d74.html",
+            "RiskScore": "120.0"
         },
         {
             "SQLDATE": "2026-12-09",
@@ -50,31 +50,13 @@
             "RiskScore": "120.0"
         },
         {
-            "SQLDATE": "2026-12-08",
-            "Actor1Name": "NVIDIA",
+            "SQLDATE": "2026-12-09",
+            "Actor1Name": "OHIO",
             "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-9.5",
-            "NumMentions": "12",
-            "SOURCEURL": "https://wcbm.com/national-headline/the-new-york-times-just-accused-jensen-huang-of-tax-murder/",
-            "RiskScore": "114.0"
-        },
-        {
-            "SQLDATE": "2026-12-14",
-            "Actor1Name": "CANTON",
-            "ActionGeo_CountryCode": "CH",
-            "GoldsteinScale": "-9.2",
-            "NumMentions": "12",
-            "SOURCEURL": "https://cedarnews.net/newstasks/1283266/canton-officer-who-police-allegedly-broke-quincy/",
-            "RiskScore": "110.39999999999999"
-        },
-        {
-            "SQLDATE": "2026-12-14",
-            "Actor1Name": "CANTON",
-            "ActionGeo_CountryCode": "CH",
-            "GoldsteinScale": "-9.0",
-            "NumMentions": "12",
-            "SOURCEURL": "https://cedarnews.net/newstasks/1283266/canton-officer-who-police-allegedly-broke-quincy/",
-            "RiskScore": "108.0"
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.boston.com/news/national-news/2026/12/09/an-ohio-mother-has-been-charged-in-the-fatal-shooting-of-2-girls-who-fought-with-her-daughter/",
+            "RiskScore": "100.0"
         },
         {
             "SQLDATE": "2026-12-11",
@@ -86,12 +68,48 @@
             "RiskScore": "100.0"
         },
         {
-            "SQLDATE": "2026-12-09",
-            "Actor1Name": "OHIO",
+            "SQLDATE": "2026-12-14",
+            "Actor1Name": "WYOMING",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-5.0",
+            "NumMentions": "20",
+            "SOURCEURL": "https://cedarnews.net/newstasks/1284436/wyoming-gop-asks-federal-court-reject-states/",
+            "RiskScore": "100.0"
+        },
+        {
+            "SQLDATE": "2026-12-15",
+            "Actor1Name": "CORRESPONDENT",
             "ActionGeo_CountryCode": "US",
             "GoldsteinScale": "-10.0",
             "NumMentions": "10",
-            "SOURCEURL": "https://www.boston.com/news/national-news/2026/12/09/an-ohio-mother-has-been-charged-in-the-fatal-shooting-of-2-girls-who-fought-with-her-daughter/",
+            "SOURCEURL": "https://www.ibtimes.co.uk/cbs-reporter-criticised-keffiyeh-milwaukee-shooting-1838964",
+            "RiskScore": "100.0"
+        },
+        {
+            "SQLDATE": "2026-12-14",
+            "Actor1Name": "FARMER",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.wdbj7.com/2026/12/14/soldier-who-found-his-voice/",
+            "RiskScore": "100.0"
+        },
+        {
+            "SQLDATE": "2026-12-14",
+            "Actor1Name": "TEXAS",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.kwtx.com/2026/12/14/2-dead-after-apparent-murder-suicide-troy/",
+            "RiskScore": "100.0"
+        },
+        {
+            "SQLDATE": "2026-12-09",
+            "Actor1Name": "NEW YORK",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.thedailystar.com/news/state/cousin-of-chinese-chef-killed-in-new-york-says-family-is-struggling-to-accept-his/article_048b8e96-0eed-5836-bf7f-80199709196e.html",
             "RiskScore": "100.0"
         },
         {
@@ -104,30 +122,39 @@
             "RiskScore": "100.0"
         },
         {
-            "SQLDATE": "2026-12-14",
-            "Actor1Name": "LOS ANGELES",
+            "SQLDATE": "2026-12-09",
+            "Actor1Name": "",
             "ActionGeo_CountryCode": "US",
             "GoldsteinScale": "-10.0",
             "NumMentions": "10",
-            "SOURCEURL": "https://kfiam640.iheart.com/content/2026-12-14-lasd-deputy-shoots-unarmed-civilian-in-west-covina-hospital/",
+            "SOURCEURL": "https://www.boston.com/news/national-news/2026/12/09/an-ohio-mother-has-been-charged-in-the-fatal-shooting-of-2-girls-who-fought-with-her-daughter/",
             "RiskScore": "100.0"
         },
         {
-            "SQLDATE": "2026-12-14",
-            "Actor1Name": "KENTUCKY",
+            "SQLDATE": "2026-12-07",
+            "Actor1Name": "CATHOLIC BISHOP",
             "ActionGeo_CountryCode": "US",
             "GoldsteinScale": "-10.0",
             "NumMentions": "10",
-            "SOURCEURL": "https://cedarnews.net/newstasks/1283261/supreme-court-lets-texas-louisiana-ten-commandments/",
+            "SOURCEURL": "https://www.ewtnnews.com/world/us/u-s-catholic-bishops-express-prayerful-solidarity-with-muslims-after-gunman-attacks-mosque",
             "RiskScore": "100.0"
         },
         {
-            "SQLDATE": "2026-12-14",
-            "Actor1Name": "UNITED STATES",
+            "SQLDATE": "2026-12-07",
+            "Actor1Name": "CATHOLIC BISHOP",
             "ActionGeo_CountryCode": "US",
             "GoldsteinScale": "-10.0",
             "NumMentions": "10",
-            "SOURCEURL": "https://katu.com/news/local/group-gathers-in-portland-to-honor-jacky-liang-life-call-for-justice-salmon-springs-new-york-city-subway-killing",
+            "SOURCEURL": "https://www.ewtnnews.com/world/us/u-s-catholic-bishops-express-prayerful-solidarity-with-muslims-after-gunman-attacks-mosque",
+            "RiskScore": "100.0"
+        },
+        {
+            "SQLDATE": "2026-12-15",
+            "Actor1Name": "ACTOR",
+            "ActionGeo_CountryCode": "UK",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.thewrap.com/creative-content/tv-shows/johnny-depp-netflix-docuseries/",
             "RiskScore": "100.0"
         },
         {
@@ -137,24 +164,6 @@
             "GoldsteinScale": "-10.0",
             "NumMentions": "10",
             "SOURCEURL": "https://www.fox9.com/news/milwaukee-islamic-center-shooting-police-investigate-targeted-attack",
-            "RiskScore": "100.0"
-        },
-        {
-            "SQLDATE": "2026-12-09",
-            "Actor1Name": "NEW YORK",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "10",
-            "SOURCEURL": "https://www.thedailystar.com/news/state/cousin-of-chinese-chef-killed-in-new-york-says-family-is-struggling-to-accept-his/article_048b8e96-0eed-5836-bf7f-80199709196e.html",
-            "RiskScore": "100.0"
-        },
-        {
-            "SQLDATE": "2026-12-09",
-            "Actor1Name": "",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "10",
-            "SOURCEURL": "https://www.boston.com/news/national-news/2026/12/09/an-ohio-mother-has-been-charged-in-the-fatal-shooting-of-2-girls-who-fought-with-her-daughter/",
             "RiskScore": "100.0"
         },
         {
@@ -176,13 +185,40 @@
             "RiskScore": "95.0"
         },
         {
-            "SQLDATE": "2026-12-14",
-            "Actor1Name": "",
+            "SQLDATE": "2026-12-15",
+            "Actor1Name": "UNITED STATES",
             "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-9.5",
+            "GoldsteinScale": "-9.2",
             "NumMentions": "10",
-            "SOURCEURL": "https://beyondchron.org/san-francisco-politics-2026-the-year-in-review/",
-            "RiskScore": "95.0"
+            "SOURCEURL": "https://www.liverpoolecho.co.uk/news/liverpool-news/teenager-put-behind-bars-after-35059210",
+            "RiskScore": "92.0"
+        },
+        {
+            "SQLDATE": "2026-12-14",
+            "Actor1Name": "UNITED STATES",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-9.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://thenewamerican.com/us/crime/dhs-investigating-african-rape-gang-in-vermont/",
+            "RiskScore": "90.0"
+        },
+        {
+            "SQLDATE": "2026-12-14",
+            "Actor1Name": "SUPREME COURT",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-9.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.eastbaytimes.com/2026/12/12/governors-mass-shootings-forever-changed-our-states-dont-take-away-our-ability-to-prevent-them/",
+            "RiskScore": "90.0"
+        },
+        {
+            "SQLDATE": "2026-12-14",
+            "Actor1Name": "UNITED KINGDOM",
+            "ActionGeo_CountryCode": "PK",
+            "GoldsteinScale": "-9.0",
+            "NumMentions": "10",
+            "SOURCEURL": "http://www.bignewsnetwork.com/news/279503953/uk-opens-rape-and-grooming-gangs-public-inquiry",
+            "RiskScore": "90.0"
         },
         {
             "SQLDATE": "2025-12-09",
@@ -192,6 +228,105 @@
             "NumMentions": "10",
             "SOURCEURL": "https://www.foxla.com/news/2-indicted-fake-police-kidnapping-100m-ransom-orange-county",
             "RiskScore": "90.0"
+        },
+        {
+            "SQLDATE": "2026-12-14",
+            "Actor1Name": "FIRE DEPARTMENT",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "8",
+            "SOURCEURL": "https://www.lpheralddispatch.com/news/local/no-injures-after-fire-at-michigan-city-bar/article_50c958c9-db37-500e-a1e1-9512a33f8d74.html",
+            "RiskScore": "80.0"
+        },
+        {
+            "SQLDATE": "2026-12-14",
+            "Actor1Name": "POLICE",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "8",
+            "SOURCEURL": "https://www.wabi.tv:443/2026/12/14/one-dead-another-hospitalized-after-monday-morning-crash-topsham/",
+            "RiskScore": "80.0"
+        },
+        {
+            "SQLDATE": "2026-12-09",
+            "Actor1Name": "KU KLUX KLAN",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "8",
+            "SOURCEURL": "https://thegrio.com/2026/12/09/scott-colom-gaza-genocide-remarks/",
+            "RiskScore": "80.0"
+        },
+        {
+            "SQLDATE": "2026-12-14",
+            "Actor1Name": "CHRISTIAN",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-5.0",
+            "NumMentions": "16",
+            "SOURCEURL": "https://news.crossmap.com/2026/12/14/christian-man-challenges-looksmaxxer-braden-peters-to-find-self-worth-in-christ/",
+            "RiskScore": "80.0"
+        },
+        {
+            "SQLDATE": "2026-12-13",
+            "Actor1Name": "LAW ENFORCEMENT OFFICER",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "8",
+            "SOURCEURL": "https://www.click2houston.com/news/local/2026/12/13/man-killed-after-shooting-at-deputies-during-standoff-in-montgomery-county/",
+            "RiskScore": "80.0"
+        },
+        {
+            "SQLDATE": "2026-12-15",
+            "Actor1Name": "MILWAUKEE",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "8",
+            "SOURCEURL": "http://www.bozemandailychronicle.com/wire/news/hundreds-pray-at-the-funeral-for-the-man-killed-in-milwaukee-mosque-shooting/article_8e4affa0-842c-559c-b2c2-39da23b70669.html",
+            "RiskScore": "80.0"
+        },
+        {
+            "SQLDATE": "2026-12-15",
+            "Actor1Name": "UNITED STATES",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "8",
+            "SOURCEURL": "https://www.hometownregister.com/news/state/illinois-quick-hits-state-taxpayers-provide-1-5b-in-higher-ed-grants/article_57416a41-755f-513b-823f-515d750fbdea.html",
+            "RiskScore": "80.0"
+        },
+        {
+            "SQLDATE": "2026-12-11",
+            "Actor1Name": "THE EUROPEAN UNION",
+            "ActionGeo_CountryCode": "RB",
+            "GoldsteinScale": "-8.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://albeu.com/english/eu-sanctions-one-bank-and-three-companies-from-serbia/1137687/",
+            "RiskScore": "80.0"
+        },
+        {
+            "SQLDATE": "2026-12-11",
+            "Actor1Name": "NEW YORK",
+            "ActionGeo_CountryCode": "CH",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "8",
+            "SOURCEURL": "https://www.tmz.com/2026/12/11/shen-yun-compound-raided-by-department-of-homeland-security/",
+            "RiskScore": "80.0"
+        },
+        {
+            "SQLDATE": "2026-12-14",
+            "Actor1Name": "POLICE",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "8",
+            "SOURCEURL": "https://www.wabi.tv:443/2026/12/14/one-dead-another-hospitalized-after-monday-morning-crash-topsham/",
+            "RiskScore": "80.0"
+        },
+        {
+            "SQLDATE": "2026-12-15",
+            "Actor1Name": "UNITED STATES",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-5.0",
+            "NumMentions": "16",
+            "SOURCEURL": "https://www.41nbc.com/jocorrin-dumas-guilty-monroe-county-sentenced-20-years/",
+            "RiskScore": "80.0"
         },
         {
             "SQLDATE": "2026-12-09",
@@ -212,85 +347,13 @@
             "RiskScore": "80.0"
         },
         {
-            "SQLDATE": "2026-12-11",
-            "Actor1Name": "NEW YORK",
-            "ActionGeo_CountryCode": "CH",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "8",
-            "SOURCEURL": "https://www.tmz.com/2026/12/11/shen-yun-compound-raided-by-department-of-homeland-security/",
-            "RiskScore": "80.0"
-        },
-        {
-            "SQLDATE": "2026-12-11",
-            "Actor1Name": "THE EUROPEAN UNION",
-            "ActionGeo_CountryCode": "RB",
-            "GoldsteinScale": "-8.0",
-            "NumMentions": "10",
-            "SOURCEURL": "https://albeu.com/english/eu-sanctions-one-bank-and-three-companies-from-serbia/1137687/",
-            "RiskScore": "80.0"
-        },
-        {
-            "SQLDATE": "2026-12-13",
-            "Actor1Name": "LAW ENFORCEMENT OFFICER",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "8",
-            "SOURCEURL": "https://www.click2houston.com/news/local/2026/12/13/man-killed-after-shooting-at-deputies-during-standoff-in-montgomery-county/",
-            "RiskScore": "80.0"
-        },
-        {
-            "SQLDATE": "2026-12-09",
-            "Actor1Name": "KU KLUX KLAN",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "8",
-            "SOURCEURL": "https://thegrio.com/2026/12/09/scott-colom-gaza-genocide-remarks/",
-            "RiskScore": "80.0"
-        },
-        {
             "SQLDATE": "2026-12-14",
-            "Actor1Name": "UTAH",
+            "Actor1Name": "WYOMING",
             "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "8",
-            "SOURCEURL": "https://www.foxnews.com/us/michael-ruiz-luigi-mangione-followed-ceo-night-before-assassination-prosecutors-say",
+            "GoldsteinScale": "-4.0",
+            "NumMentions": "20",
+            "SOURCEURL": "https://cedarnews.net/newstasks/1284436/wyoming-gop-asks-federal-court-reject-states/",
             "RiskScore": "80.0"
-        },
-        {
-            "SQLDATE": "2026-12-14",
-            "Actor1Name": "",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "8",
-            "SOURCEURL": "https://katu.com/news/local/group-gathers-in-portland-to-honor-jacky-liang-life-call-for-justice-salmon-springs-new-york-city-subway-killing",
-            "RiskScore": "80.0"
-        },
-        {
-            "SQLDATE": "2026-12-08",
-            "Actor1Name": "POLITICIAN",
-            "ActionGeo_CountryCode": "GM",
-            "GoldsteinScale": "-9.5",
-            "NumMentions": "8",
-            "SOURCEURL": "https://news.az/news/afd-victory-in-eastern-germany-puts-pressure-on-chancellor-merz",
-            "RiskScore": "76.0"
-        },
-        {
-            "SQLDATE": "2026-12-08",
-            "Actor1Name": "UNITED STATES",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-9.5",
-            "NumMentions": "8",
-            "SOURCEURL": "https://wcbm.com/national-headline/the-new-york-times-just-accused-jensen-huang-of-tax-murder/",
-            "RiskScore": "76.0"
-        },
-        {
-            "SQLDATE": "2026-12-08",
-            "Actor1Name": "GOVERNOR",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-9.5",
-            "NumMentions": "8",
-            "SOURCEURL": "https://ncpa.org/newsroom/qam/2026/12/09/script",
-            "RiskScore": "76.0"
         },
         {
             "SQLDATE": "2026-12-10",
@@ -302,15 +365,6 @@
             "RiskScore": "76.0"
         },
         {
-            "SQLDATE": "2026-12-14",
-            "Actor1Name": "CANTON",
-            "ActionGeo_CountryCode": "CH",
-            "GoldsteinScale": "-9.2",
-            "NumMentions": "8",
-            "SOURCEURL": "https://cedarnews.net/newstasks/1283266/canton-officer-who-police-allegedly-broke-quincy/",
-            "RiskScore": "73.6"
-        },
-        {
             "SQLDATE": "2026-12-09",
             "Actor1Name": "AMERICAN",
             "ActionGeo_CountryCode": "IZ",
@@ -320,12 +374,12 @@
             "RiskScore": "72.0"
         },
         {
-            "SQLDATE": "2026-12-14",
-            "Actor1Name": "CANTON",
-            "ActionGeo_CountryCode": "CH",
+            "SQLDATE": "2026-12-15",
+            "Actor1Name": "UNITED STATES",
+            "ActionGeo_CountryCode": "US",
             "GoldsteinScale": "-9.0",
             "NumMentions": "8",
-            "SOURCEURL": "https://cedarnews.net/newstasks/1283266/canton-officer-who-police-allegedly-broke-quincy/",
+            "SOURCEURL": "https://www.41nbc.com/jocorrin-dumas-guilty-monroe-county-sentenced-20-years/",
             "RiskScore": "72.0"
         },
         {
@@ -338,13 +392,22 @@
             "RiskScore": "72.0"
         },
         {
-            "SQLDATE": "2026-12-12",
-            "Actor1Name": "AUTHORITIES",
+            "SQLDATE": "2026-12-14",
+            "Actor1Name": "PRELATE",
+            "ActionGeo_CountryCode": "WE",
+            "GoldsteinScale": "-9.0",
+            "NumMentions": "8",
+            "SOURCEURL": "https://www.thebostonpilot.com/article.php?ID=203953",
+            "RiskScore": "72.0"
+        },
+        {
+            "SQLDATE": "2026-12-15",
+            "Actor1Name": "MILWAUKEE",
             "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "7",
-            "SOURCEURL": "https://ksevradio.com/the-media-line-milwaukee-mosque-reopens-after-deadly-anti-muslim-attack-kills-security-volunteer/",
-            "RiskScore": "70.0"
+            "GoldsteinScale": "-9.0",
+            "NumMentions": "8",
+            "SOURCEURL": "http://www.bozemandailychronicle.com/wire/news/hundreds-pray-at-the-funeral-for-the-man-killed-in-milwaukee-mosque-shooting/article_8e4affa0-842c-559c-b2c2-39da23b70669.html",
+            "RiskScore": "72.0"
         },
         {
             "SQLDATE": "2026-12-11",
@@ -356,21 +419,21 @@
             "RiskScore": "70.0"
         },
         {
-            "SQLDATE": "2026-12-14",
-            "Actor1Name": "STAFF MEMBER",
-            "ActionGeo_CountryCode": "UK",
-            "GoldsteinScale": "-7.0",
-            "NumMentions": "10",
-            "SOURCEURL": "https://www.birminghammail.co.uk/news/cost-of-living/dwp-benefits-claimants-issued-thursday-35054292",
-            "RiskScore": "70.0"
-        },
-        {
-            "SQLDATE": "2026-12-08",
-            "Actor1Name": "HUNTER",
+            "SQLDATE": "2026-12-12",
+            "Actor1Name": "AUTHORITIES",
             "ActionGeo_CountryCode": "US",
             "GoldsteinScale": "-10.0",
             "NumMentions": "7",
-            "SOURCEURL": "https://kyssfm.com/ixp/119/p/montana-grizzly-shot-self-defense/",
+            "SOURCEURL": "https://ksevradio.com/the-media-line-milwaukee-mosque-reopens-after-deadly-anti-muslim-attack-kills-security-volunteer/",
+            "RiskScore": "70.0"
+        },
+        {
+            "SQLDATE": "2026-12-14",
+            "Actor1Name": "UNITED KINGDOM",
+            "ActionGeo_CountryCode": "IR",
+            "GoldsteinScale": "-7.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network",
             "RiskScore": "70.0"
         },
         {
@@ -383,84 +446,21 @@
             "RiskScore": "66.5"
         },
         {
+            "SQLDATE": "2026-12-12",
+            "Actor1Name": "NEW YORK",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "6",
+            "SOURCEURL": "https://www.idsnews.com/article/2026/12/bloomington-community-memorial-jacky-liang-new-york-city-murder",
+            "RiskScore": "60.0"
+        },
+        {
             "SQLDATE": "2026-12-14",
-            "Actor1Name": "STUDENT",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-6.5",
-            "NumMentions": "10",
-            "SOURCEURL": "https://939theduck.com/five-area-school-districts-see-decline-in-academic-growth-ratings-bedford-county-improves/",
-            "RiskScore": "65.0"
-        },
-        {
-            "SQLDATE": "2026-12-08",
-            "Actor1Name": "MINNESOTA",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-2.0",
-            "NumMentions": "31",
-            "SOURCEURL": "https://www.fox9.com/news/whats-minnesotas-most-searched-beer",
-            "RiskScore": "62.0"
-        },
-        {
-            "SQLDATE": "2026-12-09",
-            "Actor1Name": "UNITED STATES",
+            "Actor1Name": "NEW YORK CITY",
             "ActionGeo_CountryCode": "US",
             "GoldsteinScale": "-10.0",
             "NumMentions": "6",
-            "SOURCEURL": "https://www.fox9.com/news/luverne-man-fatally-shot-2-people-outside-home-over-facebook-feud-charges",
-            "RiskScore": "60.0"
-        },
-        {
-            "SQLDATE": "2026-12-10",
-            "Actor1Name": "COMBAT AIRCRAFT",
-            "ActionGeo_CountryCode": "CH",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "6",
-            "SOURCEURL": "https://www.theepochtimes.com/us/us-to-test-weapon-from-space-orbit-next-year-air-force-chief-says-after-china-test-6134893",
-            "RiskScore": "60.0"
-        },
-        {
-            "SQLDATE": "2026-12-11",
-            "Actor1Name": "POLICE",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "6",
-            "SOURCEURL": "https://abc17news.com/news/national-world/cnn-national/2026/12/11/milwaukee-police-responding-to-shooting-with-multiple-victims-at-islamic-center/",
-            "RiskScore": "60.0"
-        },
-        {
-            "SQLDATE": "2026-12-08",
-            "Actor1Name": "UNITED STATES",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "6",
-            "SOURCEURL": "https://www.fox5dc.com/news/silver-spring-man-charged-first-degree-murder-rockville-metro-shooting",
-            "RiskScore": "60.0"
-        },
-        {
-            "SQLDATE": "2026-12-09",
-            "Actor1Name": "POLICE CHIEF",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "6",
-            "SOURCEURL": "https://redstate.com/beccalower/2026/12/09/report-on-illegal-arrested-for-killing-minnesota-police-chief-solves-mystery-on-why-ice-wasnt-aware-n2210315",
-            "RiskScore": "60.0"
-        },
-        {
-            "SQLDATE": "2026-12-09",
-            "Actor1Name": "MINNEAPOLIS",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "6",
-            "SOURCEURL": "https://hotair.com/john-s-2/2026/12/09/sanctuary-politics-played-a-role-in-chief-bells-death-n3821766",
-            "RiskScore": "60.0"
-        },
-        {
-            "SQLDATE": "2026-12-09",
-            "Actor1Name": "",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "6",
-            "SOURCEURL": "https://www.fox9.com/news/luverne-man-fatally-shot-2-people-outside-home-over-facebook-feud-charges",
+            "SOURCEURL": "https://wcbm.com/national-headline/phil-wong-torches-mamdani-for-lecturing-republicans-on-mosque-shooting-after-ignoring-jacky-liang/",
             "RiskScore": "60.0"
         }
     ]
