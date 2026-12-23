@@ -1,5 +1,5 @@
 {
-    "period": "20261216 to 20261222",
+    "period": "20261217 to 20261223",
     "regions_tracked": [
         "USA",
         "CHN",
@@ -10,9 +10,36 @@
         "ITA",
         "ESP"
     ],
-    "total_events_filtered": "2293",
+    "total_events_filtered": "2157",
     "events_returned": "50",
     "events": [
+        {
+            "SQLDATE": "2026-12-22",
+            "Actor1Name": "CHRISTIAN",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-5.0",
+            "NumMentions": "30",
+            "SOURCEURL": "https://news.crossmap.com/2026/12/22/pastor-woman-allegedly-kidnapped-victim-who-reported-pastor-s-non-consensual-sexual-relationship/",
+            "RiskScore": "150.0"
+        },
+        {
+            "SQLDATE": "2026-12-22",
+            "Actor1Name": "SAN DIEGO",
+            "ActionGeo_CountryCode": "EG",
+            "GoldsteinScale": "-2.0",
+            "NumMentions": "70",
+            "SOURCEURL": "https://news.crossmap.com/2026/12/22/televangelist-brian-carn-transferred-out-of-federal-prison-but-won-t-be-preaching-on-sunday/",
+            "RiskScore": "140.0"
+        },
+        {
+            "SQLDATE": "2026-12-22",
+            "Actor1Name": "MINISTRY",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-4.4",
+            "NumMentions": "30",
+            "SOURCEURL": "https://news.crossmap.com/2026/12/22/televangelist-brian-carn-transferred-out-of-federal-prison-but-won-t-be-preaching-on-sunday/",
+            "RiskScore": "132.0"
+        },
         {
             "SQLDATE": "2026-12-19",
             "Actor1Name": "MILWAUKEE",
@@ -41,15 +68,6 @@
             "RiskScore": "100.0"
         },
         {
-            "SQLDATE": "2026-12-16",
-            "Actor1Name": "COLUMBUS",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "10",
-            "SOURCEURL": "https://www.cleveland19.com/2026/12/16/mom-indicted-fatally-shooting-2-children-outside-columbus-elementary-school/",
-            "RiskScore": "100.0"
-        },
-        {
             "SQLDATE": "2026-12-17",
             "Actor1Name": "SCOTLAND",
             "ActionGeo_CountryCode": "UK",
@@ -59,30 +77,30 @@
             "RiskScore": "100.0"
         },
         {
-            "SQLDATE": "2026-12-16",
-            "Actor1Name": "BORDER PATROL AGENT",
+            "SQLDATE": "2026-12-22",
+            "Actor1Name": "VERMONT",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-5.0",
+            "NumMentions": "20",
+            "SOURCEURL": "https://www.mynbc5.com/article/tractor-trailer-crash-partially-closes-vermont-route-16-in-glover/74774840",
+            "RiskScore": "100.0"
+        },
+        {
+            "SQLDATE": "2026-12-22",
+            "Actor1Name": "BUREAUCRAT",
             "ActionGeo_CountryCode": "US",
             "GoldsteinScale": "-10.0",
             "NumMentions": "10",
-            "SOURCEURL": "https://www.corsicanadailysun.com/national/ap-news-summary-at-6-23-p-m-est/article_2a254d31-46be-5f02-ac89-84fcaef3b1ed.html",
+            "SOURCEURL": "https://www.pilotonline.com/2026/12/22/letters-for-dec-23-hospital-execs-should-be-haunted-by-perwaizs-actions/",
             "RiskScore": "100.0"
         },
         {
-            "SQLDATE": "2026-12-21",
-            "Actor1Name": "IRAN",
-            "ActionGeo_CountryCode": "IR",
+            "SQLDATE": "2026-12-22",
+            "Actor1Name": "BUFFALO",
+            "ActionGeo_CountryCode": "CU",
             "GoldsteinScale": "-10.0",
             "NumMentions": "10",
-            "SOURCEURL": "https://en.apa.az/asia/iran-announces-it-has-shot-down-another-us-drone-over-strait-of-hormuz-543586",
-            "RiskScore": "100.0"
-        },
-        {
-            "SQLDATE": "2026-12-19",
-            "Actor1Name": "MEMPHIS",
-            "ActionGeo_CountryCode": "",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "10",
-            "SOURCEURL": "https://www.fox13memphis.com/news/mpd-investigating-after-woman-shot-shows-up-at-police-station/article_69413a64-72e3-4207-8b49-f94dcd912998.html",
+            "SOURCEURL": "https://news.crossmap.com/2026/12/22/florida-ag-urges-federal-court-to-let-usda-secretary-proselytize-employees-for-christmas/",
             "RiskScore": "100.0"
         },
         {
@@ -95,12 +113,30 @@
             "RiskScore": "100.0"
         },
         {
+            "SQLDATE": "2026-12-19",
+            "Actor1Name": "MEMPHIS",
+            "ActionGeo_CountryCode": "",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.fox13memphis.com/news/mpd-investigating-after-woman-shot-shows-up-at-police-station/article_69413a64-72e3-4207-8b49-f94dcd912998.html",
+            "RiskScore": "100.0"
+        },
+        {
             "SQLDATE": "2026-12-17",
             "Actor1Name": "",
             "ActionGeo_CountryCode": "CH",
             "GoldsteinScale": "-10.0",
             "NumMentions": "10",
             "SOURCEURL": "https://www.krcu.org/2026-12-17/ahead-of-jacky-liangs-funeral-sadness-and-unease-weigh-on-his-brooklyn-community",
+            "RiskScore": "100.0"
+        },
+        {
+            "SQLDATE": "2026-12-21",
+            "Actor1Name": "IRAN",
+            "ActionGeo_CountryCode": "IR",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://en.apa.az/asia/iran-announces-it-has-shot-down-another-us-drone-over-strait-of-hormuz-543586",
             "RiskScore": "100.0"
         },
         {
@@ -111,6 +147,24 @@
             "NumMentions": "10",
             "SOURCEURL": "https://www.sott.net/article/509988-Explosion-rocks-major-Texas-petrochemical-plant",
             "RiskScore": "100.0"
+        },
+        {
+            "SQLDATE": "2026-12-23",
+            "Actor1Name": "POLICE",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.theboltonnews.co.uk/news/26835509.greater-manchester-announces-extra-patrols-around-mosques/",
+            "RiskScore": "100.0"
+        },
+        {
+            "SQLDATE": "2025-12-23",
+            "Actor1Name": "",
+            "ActionGeo_CountryCode": "IT",
+            "GoldsteinScale": "-9.5",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.thevermilion.com/income-2-0-rejected-more-soldiers-on-the-streets-and-restrictions-on-dental-care-abroad-the-maneuver-changes-again/article_24217/",
+            "RiskScore": "95.0"
         },
         {
             "SQLDATE": "2026-12-21",
@@ -131,24 +185,6 @@
             "RiskScore": "90.0"
         },
         {
-            "SQLDATE": "2026-12-22",
-            "Actor1Name": "SCOTTISH",
-            "ActionGeo_CountryCode": "UK",
-            "GoldsteinScale": "-9.0",
-            "NumMentions": "10",
-            "SOURCEURL": "https://www.glasgowtimes.co.uk/news/26836022.hundreds-waiting-glasgow-rape-crisis-centre-support/",
-            "RiskScore": "90.0"
-        },
-        {
-            "SQLDATE": "2025-12-16",
-            "Actor1Name": "GERMAN",
-            "ActionGeo_CountryCode": "GM",
-            "GoldsteinScale": "-9.0",
-            "NumMentions": "10",
-            "SOURCEURL": "https://www.heraldstandard.com/news/local_news/2026/dec/16/fayette-man-charged-in-fatal-hit-and-run/",
-            "RiskScore": "90.0"
-        },
-        {
             "SQLDATE": "2026-12-18",
             "Actor1Name": "LOS ANGELES",
             "ActionGeo_CountryCode": "US",
@@ -156,15 +192,6 @@
             "NumMentions": "9",
             "SOURCEURL": "https://www.hollywoodreporter.com/news/general-news/ex-scrubs-writer-eric-weinberg-guilty-rape-trial-1236773130/",
             "RiskScore": "81.0"
-        },
-        {
-            "SQLDATE": "2026-12-17",
-            "Actor1Name": "COLUMBUS",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "8",
-            "SOURCEURL": "https://www.cleveland19.com/2026/12/17/columbus-man-sentenced-life-prison-2024-akron-murder/",
-            "RiskScore": "80.0"
         },
         {
             "SQLDATE": "2026-12-17",
@@ -185,12 +212,21 @@
             "RiskScore": "80.0"
         },
         {
-            "SQLDATE": "2026-12-22",
-            "Actor1Name": "UNITED KINGDOM",
-            "ActionGeo_CountryCode": "UK",
-            "GoldsteinScale": "-4.0",
-            "NumMentions": "20",
-            "SOURCEURL": "https://www.readingchronicle.co.uk/news/26838018.will-uk-white-christmas-met-office-full-forecast/",
+            "SQLDATE": "2026-12-18",
+            "Actor1Name": "SINGAPOREAN",
+            "ActionGeo_CountryCode": "CH",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "8",
+            "SOURCEURL": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary",
+            "RiskScore": "80.0"
+        },
+        {
+            "SQLDATE": "2026-12-17",
+            "Actor1Name": "COLUMBUS",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "8",
+            "SOURCEURL": "https://www.cleveland19.com/2026/12/17/columbus-man-sentenced-life-prison-2024-akron-murder/",
             "RiskScore": "80.0"
         },
         {
@@ -203,40 +239,13 @@
             "RiskScore": "80.0"
         },
         {
-            "SQLDATE": "2026-12-16",
-            "Actor1Name": "UNITED STATES",
+            "SQLDATE": "2026-12-17",
+            "Actor1Name": "MASSACHUSETTS",
             "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
+            "GoldsteinScale": "-9.5",
             "NumMentions": "8",
-            "SOURCEURL": "https://www.wtoc.com/2026/12/16/second-suspect-st-helena-island-murder-arrested/",
-            "RiskScore": "80.0"
-        },
-        {
-            "SQLDATE": "2026-12-18",
-            "Actor1Name": "SINGAPOREAN",
-            "ActionGeo_CountryCode": "CH",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "8",
-            "SOURCEURL": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary",
-            "RiskScore": "80.0"
-        },
-        {
-            "SQLDATE": "2026-12-16",
-            "Actor1Name": "ST HELENA",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "8",
-            "SOURCEURL": "https://www.wtoc.com/2026/12/16/second-suspect-st-helena-island-murder-arrested/",
-            "RiskScore": "80.0"
-        },
-        {
-            "SQLDATE": "2026-12-16",
-            "Actor1Name": "RHODE ISLAND",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "8",
-            "SOURCEURL": "https://www.theepochtimes.com/us/supreme-court-allows-some-ten-commandments-displays-what-to-know-6137374",
-            "RiskScore": "80.0"
+            "SOURCEURL": "https://www.wcvb.com/article/taunton-high-school-student-hit-by-car-outside-school/74736011",
+            "RiskScore": "76.0"
         },
         {
             "SQLDATE": "2026-12-18",
@@ -248,12 +257,12 @@
             "RiskScore": "76.0"
         },
         {
-            "SQLDATE": "2026-12-17",
-            "Actor1Name": "MASSACHUSETTS",
+            "SQLDATE": "2026-12-22",
+            "Actor1Name": "UNITED STATES",
             "ActionGeo_CountryCode": "US",
             "GoldsteinScale": "-9.5",
             "NumMentions": "8",
-            "SOURCEURL": "https://www.wcvb.com/article/taunton-high-school-student-hit-by-car-outside-school/74736011",
+            "SOURCEURL": "https://www.alaskasnewssource.com/2026/12/22/first-alert-weather-day-heavy-snow-high-winds-christmas-week-storm-builds-across-alaska/",
             "RiskScore": "76.0"
         },
         {
@@ -264,6 +273,15 @@
             "NumMentions": "10",
             "SOURCEURL": "https://redstate.com/wardclark/2026/12/20/macrons-france-is-decking-the-halls-with-plywood-and-riot-police-n2210678",
             "RiskScore": "75.0"
+        },
+        {
+            "SQLDATE": "2026-12-22",
+            "Actor1Name": "BRITISH",
+            "ActionGeo_CountryCode": "NI",
+            "GoldsteinScale": "-7.2",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.thisdaylive.com/2026/12/22/power-is-made-belief-the-fragility-of-political-legitimacy-and-the-consequences-of-state-repression-in-nigeria/",
+            "RiskScore": "72.0"
         },
         {
             "SQLDATE": "2026-12-17",
@@ -284,30 +302,12 @@
             "RiskScore": "70.0"
         },
         {
-            "SQLDATE": "2026-12-16",
-            "Actor1Name": "TENNESSEE",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "7",
-            "SOURCEURL": "https://www.foxnews.com/us/former-tennessee-government-employee-reaches-settlement-state-firing-charlie-kirk-posts",
-            "RiskScore": "70.0"
-        },
-        {
-            "SQLDATE": "2026-12-16",
-            "Actor1Name": "ARIZONA",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "6",
-            "SOURCEURL": "https://www.fox10phoenix.com/news/arizona-man-given-4-years-prison-ballerina-wifes-shooting-death",
-            "RiskScore": "60.0"
-        },
-        {
-            "SQLDATE": "2026-12-18",
+            "SQLDATE": "2026-12-23",
             "Actor1Name": "UNITED STATES",
-            "ActionGeo_CountryCode": "US",
+            "ActionGeo_CountryCode": "IR",
             "GoldsteinScale": "-10.0",
             "NumMentions": "6",
-            "SOURCEURL": "https://abc7amarillo.com/news/local/suspect-indicted-for-murder-of-woman-found-buried-behind-garage-in-amarillo-leonard-torres-faith-smith-potter-county-grand-jury-salvador-torres",
+            "SOURCEURL": "https://www.thevermilion.com/how-the-war-between-the-usa-and-iran-did-not-end-explosions-excellent-deaths-and-threats-of-revenge/article_24220/",
             "RiskScore": "60.0"
         },
         {
@@ -338,24 +338,6 @@
             "RiskScore": "60.0"
         },
         {
-            "SQLDATE": "2026-12-22",
-            "Actor1Name": "THE US",
-            "ActionGeo_CountryCode": "IR",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "6",
-            "SOURCEURL": "https://www.aol.co.uk/articles/israeli-pm-gadi-eisenkot-meet-090001000.html",
-            "RiskScore": "60.0"
-        },
-        {
-            "SQLDATE": "2026-12-16",
-            "Actor1Name": "UNITED STATES",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "6",
-            "SOURCEURL": "https://www.foxcarolina.com/2026/12/16/his-intent-was-kill-this-woman-man-who-shot-ex-girlfriend-outside-upstate-walmart-pleads-guilty/",
-            "RiskScore": "60.0"
-        },
-        {
             "SQLDATE": "2026-12-21",
             "Actor1Name": "AUTHORITIES",
             "ActionGeo_CountryCode": "US",
@@ -365,30 +347,21 @@
             "RiskScore": "60.0"
         },
         {
-            "SQLDATE": "2026-12-16",
-            "Actor1Name": "MINNESOTA",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-5.0",
-            "NumMentions": "12",
-            "SOURCEURL": "https://www.wokv.com/news/national/minnesota-waits-see/JQDYBGEKOY35NDEDTDH6N3VJHQ/",
+            "SQLDATE": "2026-12-22",
+            "Actor1Name": "DUTCH",
+            "ActionGeo_CountryCode": "NL",
+            "GoldsteinScale": "-10.0",
+            "NumMentions": "6",
+            "SOURCEURL": "https://gizmodo.com/alleged-leader-of-hacking-group-behind-fbi-breach-accused-of-plotting-to-murder-google-security-researcher-2000855407",
             "RiskScore": "60.0"
         },
         {
-            "SQLDATE": "2026-12-16",
+            "SQLDATE": "2026-12-18",
             "Actor1Name": "UNITED STATES",
             "ActionGeo_CountryCode": "US",
             "GoldsteinScale": "-10.0",
             "NumMentions": "6",
-            "SOURCEURL": "https://www.wowt.com/2026/12/16/police-identify-man-killed-council-bluffs-shooting/",
-            "RiskScore": "60.0"
-        },
-        {
-            "SQLDATE": "2026-12-16",
-            "Actor1Name": "KANSAS",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-10.0",
-            "NumMentions": "6",
-            "SOURCEURL": "https://www.kmbc.com/article/sarah-gonzales-mclinn-lawrence-kansas-murder-clemency/74724427",
+            "SOURCEURL": "https://abc7amarillo.com/news/local/suspect-indicted-for-murder-of-woman-found-buried-behind-garage-in-amarillo-leonard-torres-faith-smith-potter-county-grand-jury-salvador-torres",
             "RiskScore": "60.0"
         },
         {
@@ -401,13 +374,13 @@
             "RiskScore": "57.0"
         },
         {
-            "SQLDATE": "2026-12-16",
-            "Actor1Name": "BRITISH",
-            "ActionGeo_CountryCode": "RS",
-            "GoldsteinScale": "-9.2",
+            "SQLDATE": "2026-12-20",
+            "Actor1Name": "UNITED STATES",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-9.0",
             "NumMentions": "6",
-            "SOURCEURL": "https://gcaptain.com/uk-vows-to-keep-smyrtos-detained-to-raise-cost-of-russian-oil-trade/",
-            "RiskScore": "55.199999999999996"
+            "SOURCEURL": "https://www.texarkanagazette.com/news/2026/dec/20/january-hearing-set-for-bowie-county-man-charged/",
+            "RiskScore": "54.0"
         },
         {
             "SQLDATE": "2026-12-17",
@@ -419,49 +392,76 @@
             "RiskScore": "54.0"
         },
         {
-            "SQLDATE": "2026-12-16",
-            "Actor1Name": "ARIZONA",
-            "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-9.0",
-            "NumMentions": "6",
-            "SOURCEURL": "https://www.fox10phoenix.com/news/dna-links-arizona-man-2004-sex-assault-12-year-old-girl-pd",
-            "RiskScore": "54.0"
+            "SQLDATE": "2026-12-22",
+            "Actor1Name": "CHINA",
+            "ActionGeo_CountryCode": "MY",
+            "GoldsteinScale": "-5.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.freemalaysiatoday.com/category/opinion/2026/12/23/malaysia-s-trade-is-booming-where-are-the-global-headwinds",
+            "RiskScore": "50.0"
         },
         {
-            "SQLDATE": "2026-12-20",
-            "Actor1Name": "UNITED STATES",
+            "SQLDATE": "2026-12-17",
+            "Actor1Name": "OREGON",
             "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-9.0",
-            "NumMentions": "6",
-            "SOURCEURL": "https://www.texarkanagazette.com/news/2026/dec/20/january-hearing-set-for-bowie-county-man-charged/",
-            "RiskScore": "54.0"
+            "GoldsteinScale": "-5.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://kobi5.com/news/us-and-world-news/oregons-federal-delegation-votes-to-override-epstein-veto-321958/",
+            "RiskScore": "50.0"
         },
         {
-            "SQLDATE": "2026-12-16",
-            "Actor1Name": "UNITED STATES",
+            "SQLDATE": "2026-12-19",
+            "Actor1Name": "NEW JERSEY",
             "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-9.0",
-            "NumMentions": "6",
-            "SOURCEURL": "https://www.wcax.com/2026/12/16/immigrant-support-group-responds-federal-investigation-young-men-charged-with-sexual-assault/",
-            "RiskScore": "54.0"
+            "GoldsteinScale": "-5.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.fox5ny.com/news/former-nj-councilman-sentenced-10-years-prison-illegal-gambling-ring-tied-lucchese-crime-family",
+            "RiskScore": "50.0"
         },
         {
-            "SQLDATE": "2026-12-16",
-            "Actor1Name": "UNITED STATES",
+            "SQLDATE": "2026-12-18",
+            "Actor1Name": "KANSAS CITY",
             "ActionGeo_CountryCode": "US",
-            "GoldsteinScale": "-9.0",
-            "NumMentions": "6",
-            "SOURCEURL": "https://www.fox13memphis.com/news/former-memphis-police-officer-pleads-guilty-to-child-abuse-avoids-retrial-in-rape-case/article_9ee08e98-3072-4bbc-a502-c73a9ed8a511.html",
-            "RiskScore": "54.0"
+            "GoldsteinScale": "-5.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://krcgtv.com/news/local/kansas-city-man-sentenced-to-prison-for-stabbing-in-columbia",
+            "RiskScore": "50.0"
         },
         {
-            "SQLDATE": "2026-12-16",
-            "Actor1Name": "AUSTRALIAN",
-            "ActionGeo_CountryCode": "AS",
-            "GoldsteinScale": "-6.5",
-            "NumMentions": "8",
-            "SOURCEURL": "https://www.ibtimes.com.au/igo-shares-rise-lithium-stocks-rally-1880726",
-            "RiskScore": "52.0"
+            "SQLDATE": "2026-12-17",
+            "Actor1Name": "PROSECUTOR",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-5.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.kshb.com/news/crime/kansas-city-woman-accused-of-hitting-child-in-head-with-handgun-prosecutors-say",
+            "RiskScore": "50.0"
+        },
+        {
+            "SQLDATE": "2026-12-17",
+            "Actor1Name": "ALASKA",
+            "ActionGeo_CountryCode": "US",
+            "GoldsteinScale": "-5.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.adn.com/politics/2026/12/17/alaskas-congressional-delegation-joins-most-lawmakers-to-override-trumps-veto-of-epstein-files-bill/",
+            "RiskScore": "50.0"
+        },
+        {
+            "SQLDATE": "2026-12-22",
+            "Actor1Name": "SEATTLE",
+            "ActionGeo_CountryCode": "",
+            "GoldsteinScale": "-5.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://www.king5.com/article/news/crime/suspects-rehearsed-getaway-before-tacoma-jewelry-store-robbery-detective-says/281-51e5bd55-4fc7-45bc-b00b-c5d32d8635eb",
+            "RiskScore": "50.0"
+        },
+        {
+            "SQLDATE": "2026-12-22",
+            "Actor1Name": "BUFFALO",
+            "ActionGeo_CountryCode": "CU",
+            "GoldsteinScale": "-5.0",
+            "NumMentions": "10",
+            "SOURCEURL": "https://news.crossmap.com/2026/12/22/florida-ag-urges-federal-court-to-let-usda-secretary-proselytize-employees-for-christmas/",
+            "RiskScore": "50.0"
         }
     ]
 }
